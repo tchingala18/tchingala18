@@ -29,11 +29,13 @@ Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 
 ---
 
-### 📊 Estatísticas do GitHub
+
+### 📊 Estatísticas e Consistência
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tchingala18&show_icons=true&theme=buefy&hide_border=true&count_private=true" alt="Estatísticas do GitHub de tchingala18" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tchingala18&layout=compact&theme=buefy&hide_border=true" alt="Linguagens mais usadas por tchingala18" />
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tchingala18&theme=buefy&hide_border=true" alt="Estatísticas de Streak de tchingala18" />
 </div>
 
 ---
@@ -42,8 +44,8 @@ Aqui estão algumas das tecnologias e ferramentas com as quais eu trabalho:
 
 | Plataforma | Link |
 | :--- | :--- |
-| **Email** | [Seu Email] (Substitua por seu email) |
-| **LinkedIn** | [Seu Perfil do LinkedIn] (Altamente recomendado para networking profissional) |
+| **Email** | tchingala18@gmail.com |
+| **LinkedIn** | [Carlitos Tchingala](www.linkedin.com/in/carlitos-tchingala-56283a156) |
 | **X (Twitter)** | [@Tchingala18](https://twitter.com/Tchingala18) |
 | **Instagram** | [tchingala.18](https://www.instagram.com/tchingala.18/) |
 
